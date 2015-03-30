@@ -141,14 +141,10 @@ $ syno fs getFileStationInfo --url https://admin:synology@demo.synology.com:5001
 ```yaml
 
 # Example config file, by default it should be located at:
-# ~/.syno/config.conf
+# ~/.quip-cli/config.yaml
 
-url:
-  protocol: https
-  host: localhost
-  port: 5001
-  account: admin
-  passwd: password
+auth:
+  accessToken: 'accessToken'
 ```
 
 ```bash
