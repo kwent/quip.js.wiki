@@ -130,12 +130,6 @@ $ quip usr --help
 
 # Examples
 
-## Without a configuration file
-
-```bash
-$ syno fs getFileStationInfo --url https://admin:synology@demo.synology.com:5001 --pretty
-```
-
 ## With a configuration file
 
 ```yaml
@@ -145,10 +139,6 @@ $ syno fs getFileStationInfo --url https://admin:synology@demo.synology.com:5001
 
 auth:
   accessToken: 'accessToken'
-```
-
-```bash
-$ syno fs getFileStationInfo --pretty
 ```
 
 ## With `QUIP_ACCESS_TOKEN` environment variable
